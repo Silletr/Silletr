@@ -22,12 +22,6 @@
   <img src="https://img.shields.io/badge/WSL-00A4EF?style=for-the-badge&logo=windows&logoColor=white" alt="WSL"/>
 </p>
 
-
-<p align="center">
-  <bold>Neofetch:</bold>
-  <img alt="image" src="WSL_screenshot.png" />
-</p>
-
 ---
 
 <h2 align="center">🔥 Projects</h2>
@@ -41,16 +35,10 @@
       <br/><b>LazyDeveloperHelper</b> — most active
     </td>
     <td align="center">
-      <a href="https://github.com/Silletr/Rython">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Silletr&repo=Rython&theme=dark" alt="Rython"/>
+      <a href="https://github.com/Silletr/PasswordGenerator">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Silletr&repo=PasswordGenerator&theme=dark" alt="SilletrJack"/>
       </a>
-      <br/><b>Rython</b> — my own language (Rust + Python)
-    </td>
-    <td align="center">
-      <a href="https://github.com/Silletr/SilletrJack">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Silletr&repo=SilletrJack&theme=dark" alt="SilletrJack"/>
-      </a>
-      <br/><b>SilletrJack</b> — active #3
+      <br/><b>PasswordGenerator</b> — active #2
     </td>
   </tr>
 </table>
@@ -60,12 +48,14 @@
 <h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
+  <img src="https://github-readme-stats-eta-livid-24.vercel.app/api/top-langs/?username=Silletr&layout=compact&theme=dark&hide_border=true" alt="Top Languages"/>
+</p>
+
+<p align="center">
   <img src="https://github-readme-stats-eta-livid-24.vercel.app/api?username=Silletr&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats"/>
   <img src="https://streak-stats.demolab.com/?user=Silletr" alt="GitHub Streak"/>
 </p>
-<p align="center">
-  <img src="https://github-readme-stats-eta-livid-24.vercel.app/api/top-langs/?username=Silletr&layout=compact&theme=dark&hide_border=true" alt="Top Languages"/>
-</p>
+
 
 ---
 
