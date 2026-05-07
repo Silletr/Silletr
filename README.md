@@ -1,7 +1,5 @@
 <h1 align="center">👋 Hey there! I'm Igor</h1>
 
-<a href="https://u8views.com/github/Silletr"><img src="https://u8views.com/api/v1/github/profiles/153998312/views/day-week-month-total-count.svg"></a>
-
 <p align="center">
   <i>Ukrainian coder, deathcore enjoyer, extreme vocal wannabe</i><br/>
 </p>
@@ -56,6 +54,10 @@
 <p align="center">
   <img src="https://github-readme-stats-eta-livid-24.vercel.app/api?username=Silletr&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats"/>
   <img src="https://streak-stats.demolab.com/?user=Silletr" alt="GitHub Streak"/>
+</p>
+
+<p align="center">
+ <img src="https://u8views.com/api/v1/github/profiles/153998312/views/day-week-month-total-count.svg">
 </p>
 
 
