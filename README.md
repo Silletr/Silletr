@@ -1,5 +1,7 @@
 <h1 align="center">👋 Hey there! I'm Igor</h1>
 
+<a href="https://u8views.com/github/Silletr"><img src="https://u8views.com/api/v1/github/profiles/153998312/views/day-week-month-total-count.svg"></a>
+
 <p align="center">
   <i>Ukrainian coder, deathcore enjoyer, extreme vocal wannabe</i><br/>
 </p>
