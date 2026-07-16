@@ -34,13 +34,6 @@
       </a>
       <br/><b>LazyDeveloperHelper</b> — most active
     </td>
-    <td align="center">
-      <a href="https://github.com/Silletr/PasswordGenerator">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Silletr&repo=PasswordGenerator&theme=dark" alt="SilletrJack"/>
-      </a>
-      <br/><b>PasswordGenerator</b> — active #2
-    </td>
-  </tr>
 </table>
 
 ---
