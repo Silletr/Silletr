@@ -67,6 +67,15 @@
   </a>
 </p>
 
+---
+<h2 align="center">❤️ How to support?</h2>
+<p align="center">
+  <b>Easy as is! Just send me something to this link: https://donatello.to/Silletr
+    <br>and leave your nickname in Discord or Telegram in the message - I'll contact you and tell you anything u interested in (doesn't matter is it coding, gaming, some life nuances (excepting very private ofc <;) </b>
+    </p>
+      
+---
+
 <p align="center">
   <i>"Less sleep, more code. Less routine, more breakdowns."</i> 🗿
 </p>
