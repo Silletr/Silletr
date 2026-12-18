@@ -3,7 +3,6 @@
 <p align="center">
   <i>Ukrainian coder, deathcore enjoyer, extreme vocal wannabe</i><br/>
 </p>
-
 <p align="center">
   <img src="https://img.shields.io/badge/Ukraine-FFD700?style=for-the-badge&logo=ukraine&logoColor=blue" alt="Ukraine"/><br>
   <img src="https://img.shields.io/badge/Age-No-000000?style=for-the-badge" alt="Age"/><br>
@@ -18,8 +17,7 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Lua"/>
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust"/>
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
-  <img src="https://img.shields.io/badge/WSL-00A4EF?style=for-the-badge&logo=windows&logoColor=white" alt="WSL"/>
+    <img src="https://img.shields.io/badge/OS-CachyOS-08A283?style=for-the-badge&logo=cachyos&logoColor=white" alt="OS"/><br>
 </p>
 
 ---
